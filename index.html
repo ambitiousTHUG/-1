@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ARTSTARINA — Искусство дерева для вашего сада</title>
+  <meta name="description" content="Авторские деревянные изделия ручной работы для дачи и загородного дома." />
+  <meta name="author" content="ARTSTARINA" />
+  <meta property="og:title" content="ARTSTARINA — Искусство дерева для вашего сада" />
+  <meta property="og:description" content="Авторские деревянные изделия ручной работы." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement">
+    Сайт находится в разработке студией
+    <a href="https://scopegfx.com" target="_blank" rel="noopener noreferrer">SCOPEGFX</a>
+    — скоро откроемся
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">ARTSTARINA</a>
+      <nav class="nav-desktop" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О мастере</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="brand">ARTSTARINA</span>
+      <button class="drawer-close" id="drawer-close" aria-label="Закрыть меню">&times;</button>
+    </div>
+    <nav class="nav-mobile">
+      <a href="#catalog">Каталог</a>
+      <a href="#about">О мастере</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section id="top" class="hero parchment-hero">
+      <div class="container hero-inner reveal">
+        <p class="eyebrow">Мастерская дерева</p>
+        <h1 class="wordmark">ARTSTARINA</h1>
+        <p class="tagline">— Искусство дерева для вашего сада</p>
+        <div class="divider"></div>
+        <p class="hero-text">
+          Ручное производство деревянных изделий для дачи и загородного дома. Работаю с деревом
+          уже долгое время. Изготавливаю функциональные и долговечные предметы интерьера и сада —
+          от садовой мебели до светильников. Использую отборные породы дерева, безопасные пропитки
+          и проверенную фурнитуру. Делаю так, чтобы ваше загородное хозяйство радовало глаз и
+          служило годами.
+        </p>
+        <a href="#catalog" class="btn-outline">Смотреть каталог</a>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow accent">Каталог</p>
+          <h2>Изделия мастерской</h2>
+          <div class="divider small"></div>
+        </div>
+        <div class="grid">
+          <article class="card parchment-card reveal">
+            <div class="card-img"><img src="assets/baba-yaga-house.png" alt="Домик Бабы Яги" loading="lazy" /></div>
+            <div class="card-body">
+              <h3>Домик Бабы Яги</h3>
+              <p>Высота 1 м 70 см, ширина корня 1 м 70 см. Премиальная садовая скульптура.</p>
+              <div class="price-row"><span class="label">Цена</span><span class="price">20 000 ₽</span></div>
+              <a href="https://max.me/+79203803338" target="_blank" rel="noopener noreferrer" class="btn-outline small">Узнать о наличии</a>
+            </div>
+          </article>
+
+          <article class="card parchment-card reveal">
+            <div class="card-img"><img src="assets/bear.jpeg" alt="Медведь" loading="lazy" /></div>
+            <div class="card-body">
+              <h3>Медведь</h3>
+              <p>Резная фигура медведя из массива. Ручная работа, защитная пропитка.</p>
+              <div class="price-row"><span class="label">Цена</span><span class="price">20 000 ₽</span></div>
+              <a href="https://max.me/+79203803338" target="_blank" rel="noopener noreferrer" class="btn-outline small">Узнать о наличии</a>
+            </div>
+          </article>
+
+          <article class="card parchment-card reveal">
+            <div class="card-img"><img src="assets/winter-house.png" alt="Избушка на корнях" loading="lazy" /></div>
+            <div class="card-body">
+              <h3>Избушка на корнях</h3>
+              <p>Декоративный домик на природном корне. Состаренное дерево, кровля‑щепа.</p>
+              <div class="price-row"><span class="label">Цена</span><span class="price">18 000 ₽</span></div>
+              <a href="https://max.me/+79203803338" target="_blank" rel="noopener noreferrer" class="btn-outline small">Узнать о наличии</a>
+            </div>
+          </article>
+
+          <article class="card parchment-card reveal">
+            <div class="card-img"><img src="assets/lantern.png" alt="Подсвечник / Светильник" loading="lazy" /></div>
+            <div class="card-body">
+              <h3>Подсвечник / Светильник</h3>
+              <p>Настенный светильник на массивной деревянной основе с кованым держателем.</p>
+              <div class="price-row"><span class="label">Цена</span><span class="price">3 000 ₽</span></div>
+              <a href="https://max.me/+79203803338" target="_blank" rel="noopener noreferrer" class="btn-outline small">Узнать о наличии</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section parchment-bg">
+      <div class="container narrow reveal">
+        <p class="eyebrow accent">О мастере</p>
+        <h2>Дерево, время и руки мастера</h2>
+        <div class="divider small"></div>
+        <div class="about-text">
+          <p>Каждое изделие рождается в небольшой мастерской — без конвейера и спешки. Я выбираю отборные породы дерева, сам обрабатываю каждую заготовку и довожу её до образа, который должен прожить долгую жизнь в саду или доме.</p>
+          <p>В работе использую только безопасные пропитки и проверенную фурнитуру. Это значит — изделие не боится дождя, снега и времени, а сохраняет тёплый характер живого дерева на долгие годы.</p>
+          <p class="quote">«Хорошая вещь должна радовать глаз и служить — не сезон, а поколения.»</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container narrow reveal">
+        <p class="eyebrow accent">Контакты</p>
+        <h2>Связаться с мастером</h2>
+        <div class="divider small"></div>
+        <div class="contacts">
+          <div class="location">Локация: Кострома, Москва, Ярославль</div>
+          <a href="tel:+79203803338" class="phone">+7 (920) 380-33-38</a>
+        </div>
+        <a href="https://max.me/+79203803338" target="_blank" rel="noopener noreferrer" class="btn-solid">Написать в Max Messenger</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand small">ARTSTARINA</span>
+      <span>© 2026 ARTSTARINA. Все права защищены.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
